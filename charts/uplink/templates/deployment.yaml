@@ -42,6 +42,8 @@ spec:
                 secretKeyRef:
                   name: {{ include "uplink.fullname" . }}
                   key: postgresql.url
+            - name: DB_USE_TLS
+              value: "{{ .Values.postgresql.useTLS | default false | toString }}"
             - name: CLIENT_ID
               valueFrom:
                 secretKeyRef:

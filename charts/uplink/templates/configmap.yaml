@@ -8,18 +8,13 @@ data:
   production.json: |
     {
       "host": "uplink.jenkins.io",
-      "port": 3030,
-      "public": "../public/",
+      "public": "./public/",
       "authentication": {
-        "session" : true,
         "cookie" : {
-          "secure": false,
-          "enabled": true,
-          "name": "uplink-jwt"
+          "secure": true
+        },
+        "jwtOptions": {
+          "audience": "https://uplink.jenkins.io"
         }
-      },
-      "paginate": {
-      "default": 10,
-      "max": 50
       }
     }

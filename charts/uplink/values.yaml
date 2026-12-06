@@ -50,6 +50,8 @@ tolerations: []
 affinity: {}
 postgresql:
   url: ""
+  ## 'true' to enforce TLS with Postgres
+  # useTLS: true
 client:
   id: ""
   secret: ""
