@@ -1,8 +1,8 @@
 apiVersion: v1
 description: A Helm chart for uplink.jenkins.io
 name: uplink
-version: 2.0.1
-appVersion: 2.0.2
+version: 2.0.2
+appVersion: 2.0.3
 maintainers:
 - email: jenkins-infra-team@googlegroups.com
   name: jenkins-infra-team
