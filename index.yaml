@@ -2,6 +2,18 @@ apiVersion: v1
 entries:
   accountapp:
   - apiVersion: v1
+    appVersion: 0.6.132
+    created: "2026-12-07T13:16:33.703430681Z"
+    description: A Helm chart for accounts.jenkins.io
+    digest: 8df93ad4058e1d09ae5067d41c85c6441faa47004ca7ebcc347e8326d8113a07
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: accountapp
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/accountapp-0.11.32/accountapp-0.11.32.tgz
+    version: 0.11.32
+  - apiVersion: v1
     appVersion: 0.6.131
     created: "2026-12-07T07:37:12.163817342Z"
     description: A Helm chart for accounts.jenkins.io
@@ -22934,4 +22946,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T13:15:48.11025675Z"
+generated: "2026-12-07T13:16:33.707794452Z"
