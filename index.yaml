@@ -20513,6 +20513,18 @@ entries:
     version: 0.1.23
   uplink:
   - apiVersion: v1
+    appVersion: 2.0.10
+    created: "2026-12-08T10:38:55.637217152Z"
+    description: A Helm chart for uplink.jenkins.io
+    digest: 25a8e042cf1a6372e5319cd2ae542cd9965de46c0e5f2737d52af20d93b4de2d
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: uplink
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/uplink-2.0.4/uplink-2.0.4.tgz
+    version: 2.0.4
+  - apiVersion: v1
     appVersion: 2.0.7
     created: "2026-12-08T09:01:28.755659784Z"
     description: A Helm chart for uplink.jenkins.io
@@ -22981,4 +22993,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T09:01:28.760687169Z"
+generated: "2026-12-08T10:38:55.638608094Z"
