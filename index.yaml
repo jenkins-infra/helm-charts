@@ -4693,6 +4693,18 @@ entries:
   httpd:
   - apiVersion: v1
     appVersion: v2.4
+    created: "2026-12-10T09:35:26.975642701Z"
+    description: httpd helm chart for Kubernetes
+    digest: 7f06412c2620603343647bdfb5d4d590798ffcfb32f4cad221729859f7665bb5
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: httpd
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/httpd-2.1.4/httpd-2.1.4.tgz
+    version: 2.1.4
+  - apiVersion: v1
+    appVersion: v2.4
     created: "2026-11-12T07:47:21.66473358Z"
     description: httpd helm chart for Kubernetes
     digest: fabb0b68f292b2d26076c419333ebec102d6ffff525d160625242caeaab88c6f
@@ -23025,4 +23037,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T09:33:38.242850043Z"
+generated: "2026-12-10T09:35:26.977367435Z"
