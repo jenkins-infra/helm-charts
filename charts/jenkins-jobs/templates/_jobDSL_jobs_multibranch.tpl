@@ -5,6 +5,8 @@ Generate the job-dsl definition of a multibranch job
 {{- define "multibranch-job-dsl-definition" -}}
   {{- $repository := .repository | default .id -}}
   {{- $repoOwner := (coalesce .repoOwner .root.Values.defaults.repoOwner) -}}
+  {{- $originPullRequests := not (or .disablePullRequests .disableOriginPullRequests) -}}
+  {{- $forkPullRequests := not (or .disablePullRequests .disableForkPullRequests) -}}
 multibranchPipelineJob('{{ .fullId | default .id }}') {
   triggers {
     periodicFolderTrigger {
@@ -53,12 +55,14 @@ multibranchPipelineJob('{{ .fullId | default .id }}') {
               strategyId(1) // 1-only branches that are not pull requests
             }
             {{- end }}
-            {{- if not .disablePullRequests }}
+            {{- if $originPullRequests }}
             gitHubPullRequestDiscovery {
               // 1 - Merging the pull request with the current target branch revision
               // 2 - The current pull request revision
               strategyId({{ .mergePrWithTargetRevision | default false | ternary "1" "2"  }})
             }
+            {{- end }}
+            {{- if $forkPullRequests }}
             gitHubForkDiscovery {
               // 1 - Merging the pull request with the current target branch revision
               // 2 - The current pull request revision
@@ -67,6 +71,8 @@ multibranchPipelineJob('{{ .fullId | default .id }}') {
                 gitHubTrustPermissions()
               }
             }
+            {{- end }}
+            {{- if or $originPullRequests $forkPullRequests }}
             pullRequestLabelsBlackListFilterTrait {
               labels('on-hold,ci-skip,skip-ci')
             }
@@ -90,7 +96,7 @@ multibranchPipelineJob('{{ .fullId | default .id }}') {
     {{- if eq (.buildOnFirstIndexing | toString) "<nil>" }}
               skipInitialBuildOnFirstBranchIndexing()
     {{- end }}
-    {{- if not .disablePullRequests }}
+    {{- if or $originPullRequests $forkPullRequests }}
               buildChangeRequests {
                 ignoreTargetOnlyChanges(true)
       {{- if eq (.allowUntrustedChanges | toString) "<nil>" }}
