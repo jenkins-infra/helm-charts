@@ -1,0 +1,4 @@
+jobsDefinition:
+  job-e:
+    name: Job E
+    disableOriginPullRequests: true

@@ -1,0 +1,5 @@
+jobsDefinition:
+  job-f:
+    name: Job F
+    disableOriginPullRequests: true
+    disableForkPullRequests: true
