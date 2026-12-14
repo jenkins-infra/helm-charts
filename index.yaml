@@ -21011,6 +21011,18 @@ entries:
     version: 0.1.0
   wiki:
   - apiVersion: v2
+    appVersion: 0.2.63
+    created: "2026-12-14T10:23:06.382314724Z"
+    description: A Helm chart for wiki static content
+    digest: 3fc0ce8cab8c97a6f4fbaa194e32bdaa6f3ffa3b4214a3bfe58e4d86f4484c86
+    maintainers:
+    - name: jenkins-infra-team@googlegroups.com
+    name: wiki
+    type: application
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/wiki-0.8.29/wiki-0.8.29.tgz
+    version: 0.8.29
+  - apiVersion: v2
     appVersion: 0.2.62
     created: "2026-11-24T10:31:50.508443087Z"
     description: A Helm chart for wiki static content
@@ -23110,4 +23122,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-14T10:09:55.381255011Z"
+generated: "2026-12-14T10:23:06.385171176Z"
