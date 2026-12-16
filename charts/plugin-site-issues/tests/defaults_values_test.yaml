@@ -36,3 +36,11 @@ tests:
           value: Helm
       - notExists:
           path: spec.template.metadata.annotations
+  - it: should disable the service account token automount in the pod spec, not in its metadata
+    template: deployment.yaml
+    asserts:
+      - equal:
+          path: spec.template.spec.automountServiceAccountToken
+          value: false
+      - notExists:
+          path: spec.template.metadata.automountServiceAccountToken
