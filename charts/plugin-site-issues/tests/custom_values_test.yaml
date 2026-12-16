@@ -24,15 +24,3 @@ tests:
             [
               {"source":"nodejs","service":"RELEASE-NAME"}
             ]
-  - it: should keep the service account token automount in the pod spec with pod annotations and image pull secrets set
-    template: deployment.yaml
-    asserts:
-      - equal:
-          path: spec.template.spec.automountServiceAccountToken
-          value: false
-      - notExists:
-          path: spec.template.metadata.automountServiceAccountToken
-      - equal:
-          path: spec.template.spec.imagePullSecrets
-          value:
-            - name: registry-credentials

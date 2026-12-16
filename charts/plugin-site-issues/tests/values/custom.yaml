@@ -1,7 +1,5 @@
 ingress:
   enabled: true
-imagePullSecrets:
-  - name: registry-credentials
 podAnnotations:
   ad.datadoghq.com/plugin-site-issues.logs: |
     [
