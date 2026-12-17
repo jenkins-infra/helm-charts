@@ -43,6 +43,18 @@ targets:
       key: $.image.tag
       versionincrement: patch
     scmid: default
+  updateChartMeta:
+    name: Update httpd chart appVersion
+    sourceid: latestRelease
+    transformers:
+      - addprefix: "v"
+    kind: helmchart
+    spec:
+      name: charts/httpd
+      file: Chart.yaml
+      key: $.appVersion
+      versionincrement: patch
+    scmid: default
 
 actions:
   default:

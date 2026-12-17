@@ -35,11 +35,21 @@ conditions:
 
 targets:
   updateChart:
-    name: Update rating helm chart
+    name: Update plugin-site helm chart backend image
     kind: helmchart
     spec:
       name: charts/plugin-site
       key: $.backend.image.tag
+      versionincrement: patch
+    scmid: default
+  updateChartMeta:
+    name: Update plugin-site chart appVersion
+    sourceid: latestRelease
+    kind: helmchart
+    spec:
+      name: charts/plugin-site
+      file: Chart.yaml
+      key: $.appVersion
       versionincrement: patch
     scmid: default
 

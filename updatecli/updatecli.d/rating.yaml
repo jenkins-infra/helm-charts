@@ -42,6 +42,16 @@ targets:
       key: $.image.tag
       versionincrement: patch
     scmid: default
+  updateChartMeta:
+    name: Update rating chart appVersion
+    sourceid: latestRelease
+    kind: helmchart
+    spec:
+      name: charts/rating
+      file: Chart.yaml
+      key: $.appVersion
+      versionincrement: patch
+    scmid: default
 
 actions:
   default:
