@@ -120,7 +120,7 @@ Generate the job-dsl definition of a string credential
 {{- define "string-credential-dsl-definition" }}
 configNode << 'org.jenkinsci.plugins.plaincredentials.impl.StringCredentialsImpl'(plugin: 'plain-credentials') {
 {{ include "credential-common-dsl-definition" . | indent 2 }}
-  secret(hudson.util.Secret.fromString('{{ .secret }}').getEncryptedValue())
+  secret(hudson.util.Secret.fromString('''{{ .secret }}''').getEncryptedValue())
 }
 {{- end }}
 
