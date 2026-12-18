@@ -4,7 +4,7 @@
 replicaCount: 1
 image:
   repository: dockerhubmirror.azurecr.io/jenkinsciinfra/account-app
-  tag: 0.6.139
+  tag: 1.0.0
   pullPolicy: IfNotPresent
 imagePullSecrets: []
 nameOverride: ""
