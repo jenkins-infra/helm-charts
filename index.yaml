@@ -15624,6 +15624,18 @@ entries:
     version: 0.1.0
   nginx-website:
   - apiVersion: v1
+    appVersion: 1.30.9
+    created: "2026-12-18T07:43:43.318645824Z"
+    description: A Helm chart for serving website with nginx
+    digest: c1473c27fd1178d8ff3d713283edf991614dfa06571db164968d1c0459c106ac
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: nginx-website
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/nginx-website-0.7.13/nginx-website-0.7.13.tgz
+    version: 0.7.13
+  - apiVersion: v1
     appVersion: "1.0"
     created: "2026-12-10T09:33:37.944708984Z"
     description: A Helm chart for serving website with nginx
@@ -16702,6 +16714,17 @@ entries:
     - https://github.com/jenkins-infra/helm-charts/releases/download/plugin-health-scoring-1.0.0/plugin-health-scoring-1.0.0.tgz
     version: 1.0.0
   plugin-site:
+  - apiVersion: v1
+    appVersion: v1.17.0
+    created: "2026-12-18T07:43:43.558606068Z"
+    description: A Helm chart for plugins.jenkins.io
+    digest: 993e1d4b406f8ac7e2c32d49d9e7ef4ede69b4d41e209cf28291a66a03002611
+    maintainers:
+    - name: jenkins-infra-team@googlegroups.com
+    name: plugin-site
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/plugin-site-0.6.13/plugin-site-0.6.13.tgz
+    version: 0.6.13
   - apiVersion: v1
     appVersion: "1.0"
     created: "2026-12-10T09:33:38.240398088Z"
@@ -23185,4 +23208,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T07:43:17.536151877Z"
+generated: "2026-12-18T07:43:43.563393415Z"
