@@ -18370,6 +18370,19 @@ entries:
     version: 0.1.0
   rating:
   - apiVersion: v2
+    appVersion: 0.3.21
+    created: "2026-12-18T07:44:01.564438238Z"
+    description: A Helm chart for Kubernetes
+    digest: 8ec463b5be2895753f84b849f53df0876c357e89c5a247071c78946b81fa0ebd
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: rating
+    type: application
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/rating-0.6.18/rating-0.6.18.tgz
+    version: 0.6.18
+  - apiVersion: v2
     appVersion: "1.0"
     created: "2026-12-17T18:09:52.990009419Z"
     description: A Helm chart for Kubernetes
@@ -23208,4 +23221,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T07:43:43.563393415Z"
+generated: "2026-12-18T07:44:01.565924219Z"
