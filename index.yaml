@@ -7034,6 +7034,16 @@ entries:
     version: 0.1.0
   ldap:
   - apiVersion: v1
+    created: "2026-12-21T11:34:34.912970692Z"
+    description: A Helm chart for ldap.jenkins.io
+    digest: 78d529c1ce4ef6467656d3dc3b414e0c5a7bc8e055a45c4d42dbf7c6846c156f
+    maintainers:
+    - name: jenkins-infra-team@googlegroups.com
+    name: ldap
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/ldap-4.2.35/ldap-4.2.35.tgz
+    version: 4.2.35
+  - apiVersion: v1
     created: "2026-11-25T10:29:55.690172325Z"
     description: A Helm chart for ldap.jenkins.io
     digest: 7510d37c82d2a4bfa7676a680f03404a4c9d88486e04a125f0d74b51a8b19a83
@@ -23256,4 +23266,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-21T11:34:10.183772465Z"
+generated: "2026-12-21T11:34:34.915573688Z"
