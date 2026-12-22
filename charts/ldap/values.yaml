@@ -9,7 +9,7 @@ image:
     pullPolicy: IfNotPresent
   crond:
     repository: dockerhubmirror.azurecr.io/jenkinsciinfra/ldap
-    tag: cron-2.1.50
+    tag: cron-2.1.51
     pullPolicy: IfNotPresent
 imagePullSecrets: []
 nameOverride: ""
