@@ -1,0 +1,4 @@
+jobsDefinition:
+  job-d:
+    name: Job D
+    disableForkPullRequests: true

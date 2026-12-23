@@ -42,7 +42,9 @@ jobsDefinition: {}
 #         branchIncludes: "prod dev MR-*"
 #         branchExcludes: "excluded"
 #         disableTagDiscovery: true
-#         disablePullRequests: true
+#         disablePullRequests: true                 ## Disable discovery of all pull requests (origin and forks)
+#         disableOriginPullRequests: true           ## Disable discovery of pull requests from the origin repository only
+#         disableForkPullRequests: true             ## Disable discovery of pull requests from forks only
 #         disableBranchDiscovery: true
 #         credentials:
 #            ssh-deploy-key:
