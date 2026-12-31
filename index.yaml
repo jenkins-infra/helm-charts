@@ -17254,6 +17254,19 @@ entries:
     version: 0.0.3
   plugin-site-issues:
   - apiVersion: v2
+    appVersion: 0.10.141
+    created: "2026-12-31T10:59:28.115241663Z"
+    description: plugin-site-issues
+    digest: b0e90bd51b727184b4b4d693c01e6c52c26ef0a7b3a4e1511603fcfcb1a7fba0
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: plugin-site-issues
+    type: application
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/plugin-site-issues-0.4.57/plugin-site-issues-0.4.57.tgz
+    version: 0.4.57
+  - apiVersion: v2
     appVersion: 0.10.138
     created: "2026-12-23T18:54:37.971960024Z"
     description: plugin-site-issues
@@ -23345,4 +23358,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-23T18:57:33.788428167Z"
+generated: "2026-12-31T10:59:28.118011016Z"
