@@ -8137,6 +8137,18 @@ entries:
   mirrorbits:
   - apiVersion: v1
     appVersion: v0.6.2
+    created: "2027-01-01T11:37:50.137926505Z"
+    description: Mirrobits helm chart for Kubernetes
+    digest: db26e983fcd9329b18cfce361e87ffe6270fdc6209b53801767035e8e5f1a34c
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: mirrorbits
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/mirrorbits-5.12.5/mirrorbits-5.12.5.tgz
+    version: 5.12.5
+  - apiVersion: v1
+    appVersion: v0.6.2
     created: "2026-12-22T09:28:24.95144805Z"
     description: Mirrobits helm chart for Kubernetes
     digest: 1122778d506c13ba470a225ce0a0822f5004a6f65fe7681114ff601c6b1ba918
@@ -23358,4 +23370,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-31T10:59:28.118011016Z"
+generated: "2027-01-01T11:37:50.139470356Z"
