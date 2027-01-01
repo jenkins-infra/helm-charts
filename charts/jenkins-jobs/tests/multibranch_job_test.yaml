@@ -616,3 +616,60 @@ tests:
                     displayName('Job C')
                     description('Job C')
                   }
+  - it: should generate a multibranch job without fork pull request discovery
+    values:
+      - fixtures/multibranch_no_fork_prs.yaml
+    asserts:
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubPullRequestDiscovery \{
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubForkDiscovery
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: pullRequestLabelsBlackListFilterTrait \{
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: buildChangeRequests \{
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubBranchDiscovery \{
+  - it: should generate a multibranch job without origin pull request discovery
+    values:
+      - fixtures/multibranch_no_origin_prs.yaml
+    asserts:
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubPullRequestDiscovery
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubForkDiscovery \{
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: pullRequestLabelsBlackListFilterTrait \{
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: buildChangeRequests \{
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubBranchDiscovery \{
+  - it: should not generate any pull request trait nor strategy when both origin and fork pull requests are disabled
+    values:
+      - fixtures/multibranch_no_origin_no_fork_prs.yaml
+    asserts:
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubPullRequestDiscovery
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubForkDiscovery
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: pullRequestLabelsBlackListFilterTrait
+      - notMatchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: buildChangeRequests
+      - matchRegex:
+          path: data["jobs-definition.yaml"]
+          pattern: gitHubBranchDiscovery \{
