@@ -5286,6 +5286,17 @@ entries:
     version: 0.1.1
   incrementals-publisher:
   - apiVersion: v2
+    created: "2027-01-01T11:44:34.647400117Z"
+    description: incrementals-publisher
+    digest: 3d5209dfcdc91a1a7a97f80cc4fff911c166bd291045cd6a96c0c3ce608275c4
+    maintainers:
+    - email: jenkins-infra-team@googlegroups.com
+      name: jenkins-infra-team
+    name: incrementals-publisher
+    urls:
+    - https://github.com/jenkins-infra/helm-charts/releases/download/incrementals-publisher-0.8.25/incrementals-publisher-0.8.25.tgz
+    version: 0.8.25
+  - apiVersion: v2
     created: "2026-12-14T10:09:55.379640138Z"
     description: incrementals-publisher
     digest: d127c810b62f71a483b7c754db55322bcb8633338f0cd76822f58cad4ff644bc
@@ -23383,4 +23394,4 @@ entries:
     urls:
     - https://github.com/jenkins-infra/public-charts/releases/download/wiki-0.1.0/wiki-0.1.0.tgz
     version: 0.1.0
-generated: "2027-01-01T11:41:04.201645111Z"
+generated: "2027-01-01T11:44:34.650567664Z"
