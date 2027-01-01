@@ -1,5 +1,5 @@
 apiVersion: v2
-appVersion: 0.3.22
+appVersion: 0.3.23
 description: A Helm chart for Kubernetes
 name: rating
 type: application
