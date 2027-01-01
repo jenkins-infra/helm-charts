@@ -4,7 +4,7 @@
 replicaCount: 1
 image:
   repository: dockerhubmirror.azurecr.io/jenkinsciinfra/incrementals-publisher
-  tag: 1.8.47
+  tag: 1.8.48
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
